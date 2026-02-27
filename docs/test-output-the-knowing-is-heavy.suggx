@@ -1,0 +1,433 @@
+{
+  "version": 4,
+  "song": {
+    "items": [
+      {
+        "type": "scaleMarker",
+        "scale": {
+          "noteEx": "G",
+          "type": "Ionian"
+        }
+      },
+      {
+        "type": "sectionMarker",
+        "title": "Verse 1"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "G",
+          "chordType": "Major"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "E",
+          "chordType": "Minor"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "B",
+          "chordType": "Seventh"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "C",
+          "chordType": "Major"
+        },
+        "duration": "HalfNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "C",
+          "chordType": "Major",
+          "altBass": "D"
+        },
+        "duration": "HalfNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "A",
+          "chordType": "Minor"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "D",
+          "chordType": "Major"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "G",
+          "chordType": "Major"
+        },
+        "duration": "QuarterNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "E",
+          "chordType": "Minor"
+        },
+        "duration": "QuarterNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "C",
+          "chordType": "Major"
+        },
+        "duration": "QuarterNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "D",
+          "chordType": "Major"
+        },
+        "duration": "QuarterNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "G",
+          "chordType": "Major"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "sectionMarker",
+        "title": "Verse 2"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "G",
+          "chordType": "Major"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "E",
+          "chordType": "Minor"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "B",
+          "chordType": "Seventh"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "C",
+          "chordType": "Major"
+        },
+        "duration": "HalfNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "C",
+          "chordType": "Major",
+          "altBass": "D"
+        },
+        "duration": "HalfNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "A",
+          "chordType": "Minor"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "D",
+          "chordType": "Major"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "G",
+          "chordType": "Major"
+        },
+        "duration": "QuarterNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "E",
+          "chordType": "Minor"
+        },
+        "duration": "QuarterNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "C",
+          "chordType": "Major"
+        },
+        "duration": "QuarterNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "D",
+          "chordType": "Major"
+        },
+        "duration": "QuarterNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "G",
+          "chordType": "Major"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "sectionMarker",
+        "title": "Verse 3"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "G",
+          "chordType": "Major"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "E",
+          "chordType": "Minor"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "B",
+          "chordType": "Seventh"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "C",
+          "chordType": "Major"
+        },
+        "duration": "HalfNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "C",
+          "chordType": "Major",
+          "altBass": "D"
+        },
+        "duration": "HalfNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "A",
+          "chordType": "Minor"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "D",
+          "chordType": "Major"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "G",
+          "chordType": "Major"
+        },
+        "duration": "QuarterNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "E",
+          "chordType": "Minor"
+        },
+        "duration": "QuarterNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "C",
+          "chordType": "Major"
+        },
+        "duration": "QuarterNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "D",
+          "chordType": "Major"
+        },
+        "duration": "QuarterNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "G",
+          "chordType": "Major"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "sectionMarker",
+        "title": "Verse 4"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "G",
+          "chordType": "Major"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "E",
+          "chordType": "Minor"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "B",
+          "chordType": "Seventh"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "C",
+          "chordType": "Major"
+        },
+        "duration": "HalfNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "C",
+          "chordType": "Major",
+          "altBass": "D"
+        },
+        "duration": "HalfNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "A",
+          "chordType": "Minor"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "D",
+          "chordType": "Major"
+        },
+        "duration": "WholeNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "G",
+          "chordType": "Major"
+        },
+        "duration": "QuarterNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "E",
+          "chordType": "Minor"
+        },
+        "duration": "QuarterNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "C",
+          "chordType": "Major"
+        },
+        "duration": "QuarterNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "D",
+          "chordType": "Major"
+        },
+        "duration": "QuarterNote"
+      },
+      {
+        "type": "chordEvent",
+        "chord": {
+          "note": "G",
+          "chordType": "Major"
+        },
+        "duration": "DoubleWholeNote"
+      }
+    ]
+  },
+  "instrument": "Piano",
+  "defaultArpeggiation": {},
+  "defaultHumanization": {
+    "timing": 0.0,
+    "velocity": 0.0
+  },
+  "looping": false,
+  "instrumentSound": true,
+  "metronomeSound": false,
+  "synthEffects": {
+    "reverbAmount": 0.1,
+    "delayAmount": 0.0,
+    "delayFeedback": 0.5,
+    "delayDuration": "DottedQuarterNote"
+  }
+}

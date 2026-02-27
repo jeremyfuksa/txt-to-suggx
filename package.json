@@ -1,0 +1,48 @@
+{
+  "name": "md-to-suggester",
+  "version": "0.1.0",
+  "description": "Convert markdown chord charts to Suggester 2 .suggx files",
+  "main": "dist/index.js",
+  "bin": {
+    "md-to-suggester": "./dist/cli-wrapper.mjs"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "lint": "eslint src",
+    "lint:fix": "eslint src --fix",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:single": "vitest run"
+  },
+  "keywords": [
+    "markdown",
+    "chord",
+    "music",
+    "midi",
+    "suggester"
+  ],
+  "author": "Jeremy Fuksa",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.11.0",
+    "eslint": "^8.56.0",
+    "prettier": "^3.2.5",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist"
+  ]
+}
