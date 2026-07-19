@@ -1,0 +1,5 @@
+node_modules/
+dist/
+electron/node_modules/
+electron/release/
+.DS_Store

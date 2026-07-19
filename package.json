@@ -4,7 +4,7 @@
   "description": "Convert markdown chord charts to Suggester 2 .suggx files",
   "main": "dist/index.js",
   "bin": {
-    "md-to-suggester": "./dist/cli-wrapper.mjs"
+    "md-to-suggester": "./dist/index.js"
   },
   "type": "module",
   "scripts": {
