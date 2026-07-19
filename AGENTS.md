@@ -6,15 +6,15 @@ CLI tool converting markdown chord charts to Suggester 2 `.suggx` files for MIDI
 ## Tech Stack
 - Language: TypeScript
 - Runtime: Node.js
-- CLI Framework: commander or yargs
+- CLI Framework: commander
 - Core dependencies: js-yaml (for front matter parsing)
 
 ## Build Commands
 ```bash
-npm run build          # Compile TypeScript to dist/
-npm run dev            # Watch mode with tsx or ts-node
-npm run lint           # ESLint checking
-npm run lint:fix       # Auto-fix lint issues
+npm run build          # Bundle to dist/ with tsup
+npm run dev            # tsup watch mode
+npm run lint           # BROKEN: no ESLint config in repo (see CLAUDE.md)
+npm run lint:fix       # BROKEN: same
 npm run typecheck      # tsc --noEmit
 npm run test           # Run all tests
 npm run test:watch     # Watch mode for tests
@@ -23,14 +23,8 @@ npm run test:single <file>  # Run specific test file
 
 ## Running a Single Test
 ```bash
-# Using Jest
-npm test -- --testPathPattern=chord-parser.test.ts
-
-# Using Vitest
+# Vitest
 npm test -- chord-parser.test.ts
-
-# Using Mocha
-npm test -- --grep "parse major triads"
 ```
 
 ## Code Style Guidelines
@@ -100,8 +94,7 @@ throw new Error(`Line ${lineNumber}: Invalid chord symbol '${symbol}'. Valid not
 - Set version field to 4
 
 ### Testing
-- Unit tests per module in `tests/*.test.ts`
-- Fixtures in `tests/fixtures/*.md`
+- Unit tests per module in `tests/*.test.ts` (inline string fixtures; integration test uses `docs/test-input-the-knowing-is-heavy.md`)
 - Test both success and error paths
 - Validate generated JSON against Suggester format
 - Test edge cases: slash chords, unusual durations, rests
@@ -134,7 +127,7 @@ throw new Error(`Line ${lineNumber}: Invalid chord symbol '${symbol}'. Valid not
 - Blank lines ignored
 - - means continue previous chord
 
-## File Structure (planned)
+## File Structure
 ```
 src/
 ├── index.ts              # CLI entry point
